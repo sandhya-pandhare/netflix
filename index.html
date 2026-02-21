@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color:#141414;
+    color:white;
+}
+
+/* Header */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background-color:#000;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#E50914;
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav ul li:hover{
+    color:#E50914;
+}
+
+/* Banner */
+.banner{
+    height:90vh;
+    background:url('https://picsum.photos/1600/900?blur=4') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    padding:0 60px;
+    margin-top:80px;
+}
+
+.banner-content{
+    max-width:600px;
+}
+
+.banner h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.banner p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.btn{
+    padding:10px 25px;
+    margin-right:10px;
+    border:none;
+    background-color:#E50914;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.btn-secondary{
+    background-color:gray;
+}
+
+/* Movies Section */
+.movies{
+    padding:40px 60px;
+}
+
+.movies h2{
+    margin-bottom:20px;
+}
+
+.movie-row{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.movie-row::-webkit-scrollbar{
+    display:none;
+}
+
+.movie-row img{
+    width:200px;
+    border-radius:6px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.movie-row img:hover{
+    transform:scale(1.1);
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    margin-top:30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{
+        padding:15px 20px;
+    }
+
+    .banner{
+        padding:0 20px;
+    }
+
+    .banner h1{
+        font-size:32px;
+    }
+
+    .movie-row img{
+        width:140px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NETFLIX</div>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>TV Shows</li>
+            <li>Movies</li>
+            <li>New & Popular</li>
+            <li>My List</li>
+        </ul>
+    </nav>
+</header>
+
+<section class="banner">
+    <div class="banner-content">
+        <h1>Unlimited Movies, TV Shows and More</h1>
+        <p>Watch anywhere. Cancel anytime.</p>
+        <button class="btn">Play</button>
+        <button class="btn btn-secondary">More Info</button>
+    </div>
+</section>
+
+<section class="movies">
+    <h2>Popular on Netflix</h2>
+    <div class="movie-row">
+        <img src="https://picsum.photos/200/300?random=1">
+        <img src="https://picsum.photos/200/300?random=2">
+        <img src="https://picsum.photos/200/300?random=3">
+        <img src="https://picsum.photos/200/300?random=4">
+        <img src="https://picsum.photos/200/300?random=5">
+        <img src="https://picsum.photos/200/300?random=6">
+    </div>
+</section>
+
+<section class="movies">
+    <h2>Trending Now</h2>
+    <div class="movie-row">
+        <img src="https://picsum.photos/200/300?random=7">
+        <img src="https://picsum.photos/200/300?random=8">
+        <img src="https://picsum.photos/200/300?random=9">
+        <img src="https://picsum.photos/200/300?random=10">
+        <img src="https://picsum.photos/200/300?random=11">
+        <img src="https://picsum.photos/200/300?random=12">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Netflix Clone | Made for GitHub Project</p>
+</footer>
+
+</body>
+</html>
